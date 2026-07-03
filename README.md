@@ -118,6 +118,3 @@ Copy `.env.example` → `.env` and fill in:
 
 ---
 
-## License
-
-MIT
